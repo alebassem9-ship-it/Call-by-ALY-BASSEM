@@ -6,7 +6,7 @@ import android.os.Build
 import java.io.File
 import java.io.IOException
 
-class VoiceNoteRecorder(context: Context) {
+class VoiceNoteRecorder(private val context: Context) {
     private val outputDirectory = File(context.filesDir, "voice-notes")
     private var recorder: MediaRecorder? = null
     private var currentFile: File? = null
